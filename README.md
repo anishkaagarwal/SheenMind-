@@ -10,6 +10,25 @@
 This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
 Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
 
+## Run locally
+
+**Prerequisites**
+- Node.js 18.17 or later (Next.js 14 requires it; Node 20 LTS recommended)
+- pnpm (`npm install -g pnpm`, or `corepack enable`)
+
+**Steps**
+
+```bash
+git clone https://github.com/anishkaagarwal/SheenMind-.git
+cd SheenMind-
+pnpm install
+pnpm dev
+```
+
+Then open [http://localhost:3000](http://localhost:3000). No environment variables are required.
+
+Other scripts: `pnpm build` (production build), `pnpm start` (serve the build), `pnpm lint`.
+
 ## Deployment
 
 Your project is live at:
