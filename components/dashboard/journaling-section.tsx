@@ -128,7 +128,7 @@ export function JournalingSection() {
           </div>
 
           <div>
-            <label className="text-sm font-medium text-gray-700 mb-2 block">What's on your mind?</label>
+            <label className="text-sm font-medium text-gray-700 mb-2 block">What&apos;s on your mind?</label>
             <Textarea
               placeholder="Write about your day, feelings, thoughts, or anything you'd like to remember..."
               value={currentEntry}

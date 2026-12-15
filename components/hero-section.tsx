@@ -13,7 +13,7 @@ export function HeroSection() {
             <span className="text-primary">Companion</span>
           </h1>
           <p className="text-xl text-muted-foreground text-balance max-w-3xl mx-auto mb-4">
-            Government of J&K's official mental health platform for college students. Access TeleManas support, peer
+            Government of J&K&apos;s official mental health platform for college students. Access TeleManas support, peer
             mentoring, professional counseling, and wellness tools - even with low bandwidth connectivity.
           </p>
           <div className="flex items-center justify-center space-x-4 mb-8 text-sm text-blue-700">

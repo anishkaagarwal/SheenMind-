@@ -259,7 +259,7 @@ export function BreathingExercise({ isOpen, onClose }: BreathingExerciseProps) {
                   <div className="text-sm">
                     <p className="font-medium mb-1">Instructions:</p>
                     <p className="text-muted-foreground">
-                      Find a comfortable position, close your eyes if you'd like, and follow the breathing pattern. The
+                      Find a comfortable position, close your eyes if you&apos;d like, and follow the breathing pattern. The
                       circle will guide your breath - expand as you inhale, contract as you exhale.
                     </p>
                   </div>

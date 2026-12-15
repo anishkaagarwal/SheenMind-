@@ -278,7 +278,7 @@ export default function DashboardPage() {
                   </div>
                   <div className="p-4 bg-blue-50 rounded-lg border border-blue-200">
                     <h4 className="font-medium text-blue-800">Recommendation</h4>
-                    <p className="text-sm text-blue-700 mt-1">Continue your journaling practice - it's helping!</p>
+                    <p className="text-sm text-blue-700 mt-1">Continue your journaling practice - it&apos;s helping!</p>
                   </div>
                   <div className="p-4 bg-orange-50 rounded-lg border border-orange-200">
                     <h4 className="font-medium text-orange-800">Goal</h4>

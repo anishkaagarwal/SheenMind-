@@ -117,7 +117,7 @@ export function MoodTracker() {
           </div>
 
           <Button onClick={handleSaveMood} className="w-full">
-            Save Today's Mood
+            Save Today&apos;s Mood
           </Button>
         </CardContent>
       </Card>

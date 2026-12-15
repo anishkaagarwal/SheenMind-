@@ -316,12 +316,12 @@ export function BookingDialog({ counselor, isOpen, onClose }: BookingDialogProps
             </Card>
 
             <div className="bg-muted p-4 rounded-lg text-sm">
-              <p className="font-medium mb-2">What's Next?</p>
+              <p className="font-medium mb-2">What&apos;s Next?</p>
               <ul className="text-left space-y-1 text-muted-foreground">
-                <li>• You'll receive a confirmation email with appointment details</li>
+                <li>• You&apos;ll receive a confirmation email with appointment details</li>
                 <li>• A reminder will be sent 24 hours before your session</li>
                 <li>• You can reschedule or cancel up to 4 hours before the appointment</li>
-                <li>• For video sessions, you'll receive a meeting link via email</li>
+                <li>• For video sessions, you&apos;ll receive a meeting link via email</li>
               </ul>
             </div>
 
