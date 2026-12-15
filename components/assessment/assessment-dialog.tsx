@@ -342,7 +342,7 @@ export function AssessmentDialog({ assessment, isOpen, onClose }: AssessmentDial
                 <CardContent className="pt-6">
                   <h4 className="font-semibold text-red-800 mb-2">Immediate Support Available</h4>
                   <p className="text-sm text-red-700 mb-3">
-                    If you're having thoughts of self-harm or suicide, please reach out for help immediately:
+                    If you&apos;re having thoughts of self-harm or suicide, please reach out for help immediately:
                   </p>
                   <div className="space-y-2 text-sm">
                     <div>

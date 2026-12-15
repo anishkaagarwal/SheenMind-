@@ -214,7 +214,7 @@ export function CounselorGrid() {
               <div>
                 <p className="text-sm font-medium mb-2 flex items-center">
                   <Clock className="h-4 w-4 mr-1" />
-                  Today's Available Slots:
+                  Today&apos;s Available Slots:
                 </p>
                 <div className="flex flex-wrap gap-1">
                   {counselor.availableSlots.slice(0, 3).map((slot) => (

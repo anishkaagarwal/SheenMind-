@@ -223,7 +223,7 @@ export function AssessmentOverview() {
             <h3 className="font-semibold mb-2">Important Notice</h3>
             <p className="text-sm text-muted-foreground">
               These assessments are screening tools and not diagnostic instruments. They cannot replace professional
-              clinical judgment. If you're experiencing severe symptoms or having thoughts of self-harm, please seek
+              clinical judgment. If you&apos;re experiencing severe symptoms or having thoughts of self-harm, please seek
               immediate professional help or contact emergency services.
             </p>
           </CardContent>
