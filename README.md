@@ -28,7 +28,7 @@ pnpm dev
 
 Then open [http://localhost:3000](http://localhost:3000). No environment variables are required.
 
-Other scripts: `pnpm build` (production build), `pnpm start` (serve the build), `pnpm lint`.
+Other scripts: `pnpm build` (production build), `pnpm start` (serve the build), `pnpm lint`, `pnpm typecheck` (TypeScript check, no output files).
 
 ## Deployment
 
